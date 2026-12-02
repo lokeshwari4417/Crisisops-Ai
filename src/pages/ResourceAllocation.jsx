@@ -20,7 +20,7 @@ export default function ResourceAllocation() {
   const [newZoneName, setNewZoneName] = useState('');
   const [newZonePop, setNewZonePop] = useState(5000);
   const [newZonePriority, setNewZonePriority] = useState('High');
-  const [newZoneSeverity, setNewZoneSeverity] = useState(65);
+  const [newZoneSeverity] = useState(65);
 
   const allocationResult = useMemo(
     () => allocateResourcesAuto(resources, zones),

@@ -1,9 +1,9 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { Menu, Calendar, HardDrive } from 'lucide-react';
 import { format } from 'date-fns';
 
 export default function TopHeader({ onMenuClick }) {
-  const today = format(new Date(), 'EEE, MMM d, yyyy');
+  const [today] = useState(() => format(new Date(), 'EEE, MMM d, yyyy'));
 
   return (
     <header className="sticky top-0 z-30 bg-[#F8F5EF]/90 backdrop-blur-md border-b border-[#E8E5DD] px-4 sm:px-8 py-3.5 flex items-center justify-between no-print">
